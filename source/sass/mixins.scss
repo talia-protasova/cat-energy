@@ -1,0 +1,114 @@
+@mixin media-mobile {
+  @media (min-width: $phones) {
+    @content;
+  }
+}
+
+@mixin media-tablet {
+  @media (min-width: $tablets) {
+    @content;
+  }
+}
+
+@mixin media-desktop {
+  @media (min-width: $desktops) {
+    @content;
+  }
+}
+
+@mixin retina {
+  @media (min-resolution: $resolution2x) {
+    @content;
+  }
+}
+
+@mixin reset-style-link {
+  color: $currentColor;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+
+@mixin reset-list-slyle {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@mixin reset-text-slyle {
+  margin: 0;
+  padding: 0;
+}
+
+@mixin reset-style-button {
+  font-family: $main-font;
+  text-align: center;
+  border: none;
+  background-color: $button-color;
+  appearance: none;
+  text-decoration: none;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+@mixin font(
+  $fontFamily: $main-font,
+  $fontSize: 16px,
+  $lineHeight: 20px,
+  $fontWeight: $font-weight-normal,
+  $fontStyle: normal
+) {
+  font-family: $fontFamily;
+  font-size: $fontSize;
+  line-height: $lineHeight;
+  font-weight: $fontWeight;
+  font-style: $fontStyle;
+}
+
+@mixin text-fs20-lh30 {
+  @include font($main-font, 20px, 30px, $font-weight-normal, normal);
+}
+
+@mixin title-fs36-lh36 {
+  @include font($main-font, 36px, 36px, $font-weight-normal, normal);
+}
+
+@mixin title-fs60-lh60 {
+  @include font($main-font, 60px, 60px, $font-weight-normal, normal);
+}
+
+@mixin secondary-titles-fs36-lh40 {
+  @include font($main-font, 36px, 40px, $font-weight-normal, normal);
+}
+
+@mixin secondary-subtitles-fs24-lh24 {
+  @include font($main-font, 24px, 24px, $font-weight-normal, normal);
+}
+
+@mixin small-titles-fs16 {
+  @include font($main-font, 16px, 16px, $font-weight-normal, normal);
+}
+
+@mixin basic-text-fs16-lh20 {
+  @include font($accent-font, 16px, 20px, $font-weight-normal, normal);
+}
+
+@mixin big-text-fs24 {
+  @include font($main-font, 24px, 26px, $font-weight-normal, normal);
+}
+
+@mixin plain-text-fs14 {
+  @include font($accent-font, 14px, 18px, $font-weight-normal, normal);
+}
+
+@mixin tables-basic-font-fs12 {
+  @include font($accent-font, 12px, 16px, $font-weight-normal, normal);
+}
+
+@mixin links-fs20 {
+  @include font($main-bold-font, 20px, 24px, $font-weight-normal, normal);
+}
+
+@mixin nav-links-fs18-lh24 {
+  @include font($main-font, 18px, 24px, $font-weight-normal, normal);
+}

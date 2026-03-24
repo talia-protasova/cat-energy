@@ -1,0 +1,56 @@
+.button {
+  @include reset-style-button;
+  display: block;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  font-style: normal;
+  font-weight: $font-weight-normal;
+  font-size: 14px;
+  line-height: 20px;
+  color: $light-text;
+  transition: all 0.2s;
+
+  @include media-tablet {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    font-size: $btn-tablet-fs;
+  }
+}
+
+.button:hover {
+  background-color: $btn-hover-color;
+}
+
+.button:active {
+  color: $partial-opacity-white;
+}
+
+.button--show-more {
+  background-color: $primary-grey-bg;
+  color: $grey-text;
+
+  @include media-tablet {
+    font-size: $card-btn-tablet-fs;
+  }
+
+  @include media-desktop {
+    margin-bottom: 38px;
+  }
+}
+
+.button--buy {
+  @include basic-text-fs16-lh20;
+  display: block;
+  font-family: $main-font;
+  color: $light-text;
+}
+
+.button--show-more:hover {
+  background-color: $show-more-btn-hover;
+}
+
+.button--show-more:active {
+  background-color: $show-more-btn-hover;
+  color: $grey-text;
+  opacity: 0.3;
+}

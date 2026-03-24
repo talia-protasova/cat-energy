@@ -1,0 +1,232 @@
+.example {
+  margin-top: 42px;
+  padding-bottom: 33px;
+  background-color: $secondary-grey-bg;
+
+  @include media-tablet {
+    padding-bottom: 0;
+    background: linear-gradient(
+      to bottom,
+      $primary-bg-color 579px,
+      $primary-grey-bg 137px
+    );
+  }
+
+  @include media-desktop {
+    margin-top: 25px;
+    min-height: 595px;
+    background-image: linear-gradient(
+        to bottom,
+        $primary-bg-color 135px,
+        transparent 130px
+      ),
+      linear-gradient(to right, $primary-grey-bg 100%, $secondary-grey-bg 40%);
+  }
+}
+
+.example__wrapper {
+  padding-top: 24px;
+
+  @include media-tablet {
+    padding-top: 0;
+  }
+}
+
+.example__list {
+  margin-top: 25px;
+  text-align: center;
+
+  @include media-tablet {
+    margin-top: 52px;
+    width: 100%;
+  }
+
+  @include media-desktop {
+    margin-top: 67px;
+  }
+}
+
+.example__container {
+  @include media-desktop {
+    display: grid;
+    grid-template-columns: 436px 1fr;
+    column-gap: 134px;
+  }
+}
+
+.example__info {
+  @include media-desktop {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-bottom: 50px;
+  }
+}
+
+.example__main-title {
+  @include secondary-titles-fs36-lh40;
+  @include reset-text-slyle;
+  margin-bottom: 33px;
+
+  @include media-tablet {
+    @include title-fs60-lh60;
+    margin-bottom: 66px;
+  }
+
+  @include media-desktop {
+    margin-bottom: 146px;
+  }
+}
+
+.example__description {
+  @include plain-text-fs14;
+  @include reset-text-slyle;
+  color: $grey-text;
+
+  @include media-tablet {
+    @include basic-text-fs16-lh20;
+    padding-right: 25px;
+    line-height: $basic-text-tablet-lh;
+  }
+
+  @include media-desktop {
+    padding-right: 0;
+  }
+}
+
+.example__layout {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.example__table {
+  position: relative;
+  padding: 12px 17px 12px;
+  width: 124px;
+  border: 1px solid $border-color;
+  border-radius: 3px;
+
+  @include media-tablet {
+    width: 162px;
+    padding-bottom: 9px;
+  }
+
+  @include media-desktop {
+    padding-top: 13px;
+  }
+}
+
+.example__table--space {
+  margin-left: auto;
+
+  @include media-tablet {
+    margin-left: 42px;
+  }
+}
+
+.example__in-numbers {
+  @include secondary-subtitles-fs24-lh24;
+  display: block;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+
+  @include media-tablet {
+    margin-bottom: 8px;
+    font-size: $example-table-tablet-fs;
+    line-height: $example-table-tablet-lh;
+  }
+
+  @include media-desktop {
+    margin-bottom: 6px;
+  }
+}
+
+.example__in-words {
+  @include tables-basic-font-fs12;
+  position: absolute;
+  left: 50%;
+  bottom: -2px;
+  transform: translate(-50%, 50%);
+  width: 84px;
+  line-height: $example-table-lh;
+  color: $grey-text;
+  background-color: $secondary-grey-bg;
+
+  @include media-tablet {
+    bottom: 0;
+    font-size: $example-table-fs;
+    line-height: $example-words-table-tablet-lh;
+    background-color: $primary-bg-color;
+    width: 130px;
+    margin: 0 auto;
+  }
+
+  @include media-desktop {
+    background-color: $primary-grey-bg;
+  }
+}
+
+.example__table-result {
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+  margin-top: 32px;
+
+  @include media-tablet {
+    flex-direction: column;
+    text-align: right;
+    max-width: 250px;
+    margin-top: 0;
+    margin-left: auto;
+  }
+
+  @include media-desktop {
+    flex-direction: row;
+    justify-content: flex-start;
+    margin-top: 61px;
+    margin-left: 0;
+    text-align: left;
+    max-width: 100%;
+  }
+}
+
+.example__result-cost {
+  @include tables-basic-font-fs12;
+  font-size: $example-table-fs;
+  font-family: $main-font;
+  line-height: $example-result-lh;
+  text-transform: uppercase;
+
+  @include media-tablet {
+    font-size: $example-result-fs;
+    width: 100%;
+  }
+
+  @include media-desktop {
+    width: 85%;
+  }
+}
+
+.example__result-title {
+  @include tables-basic-font-fs12;
+  font-size: $example-table-fs;
+
+  order: -1;
+  font-family: $main-font;
+  line-height: $example-result-lh;
+  text-transform: uppercase;
+
+  @include media-tablet {
+    margin-bottom: 8px;
+    font-size: $example-result-fs;
+    width: 100%;
+  }
+
+  @include media-desktop {
+    margin-bottom: 0;
+  }
+}

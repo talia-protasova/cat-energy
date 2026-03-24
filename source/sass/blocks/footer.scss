@@ -1,0 +1,255 @@
+.footer {
+  position: relative;
+  background-color: $primary-grey-bg;
+
+  @include media-desktop {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 550px;
+  }
+}
+
+.footer__contacts {
+  background-color: $primary-grey-bg;
+  z-index: 1;
+
+  @include media-desktop {
+    background-color: transparent;
+  }
+}
+
+.footer__contacts .wrapper {
+  padding-top: 29px;
+  padding-bottom: 25px;
+
+  @include media-tablet {
+    background-color: $primary-grey-bg;
+  }
+
+  @include media-desktop {
+    padding: 0 110px;
+    background-color: transparent;
+  }
+}
+
+.footer__contacts-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  @include media-tablet {
+    padding: 35px 42px 33px 40px;
+  }
+
+  @include media-desktop {
+    padding: 63px 79px 56px 75px;
+    z-index: 2;
+    display: flex;
+    width: 570px;
+    margin-bottom: 109px;
+    background-color: $primary-bg-color;
+  }
+}
+
+.footer__contacts--index {
+  background-color: $primary-bg-color;
+
+  @include media-desktop {
+    background-color: transparent;
+  }
+}
+
+.footer__contacts--index .wrapper {
+  background-color: $primary-bg-color;
+
+  @include media-desktop {
+    background-color: transparent;
+  }
+}
+
+.footer__contacts-title {
+  @include basic-text-fs16-lh20;
+  @include reset-text-slyle;
+  font-family: $main-font;
+  text-transform: uppercase;
+
+  @include media-tablet {
+    font-size: $footer-contacts-tablet-fs;
+    line-height: $footer-contacts-tablet-lh;
+    width: 30%;
+  }
+
+  @include media-desktop {
+    width: 40%;
+  }
+}
+
+.footer__contacts-city {
+  @include media-tablet {
+    display: block;
+    margin-top: 20px;
+  }
+}
+
+.footer__contacts-address {
+  @include plain-text-fs14;
+  @include reset-text-slyle;
+  margin-left: 18px;
+  line-height: $footer-adress-tablet-lh;
+  color: $grey-text;
+
+  @include media-tablet {
+    @include basic-text-fs16-lh20;
+    text-align: right;
+    width: 30%;
+  }
+
+  @include media-desktop {
+    width: 40%;
+    text-align: left;
+  }
+}
+
+.footer__map {
+  height: 360px;
+  width: 100%;
+  background-image: url("../img/footer/map/mobile/bg-map-mobile@1x.png");
+  background-position: center center;
+  background-size: cover;
+
+  @include retina {
+    background-image: url("../img/footer/map/mobile/bg-map-mobile@2x.png");
+  }
+
+  @include media-tablet {
+    height: 400px;
+    background-image: url("../img/footer/map/tablet/bg-map-tablet@1x.png");
+
+    @include retina {
+      background-image: url("../img/footer/map/tablet/bg-map-tablet@2x.png");
+    }
+  }
+
+  @include media-desktop {
+    position: absolute;
+    top: 0;
+    background-image: url("../img/footer/map/desktop/bg-map-desktop@1x.png");
+
+    @include retina {
+      background-image: url("../img/footer/map/desktop/bg-map-desktop@2x.png");
+    }
+  }
+}
+
+.footer__block--logo {
+  margin-bottom: 32px;
+
+  @include media-tablet {
+    margin: 0;
+  }
+}
+
+.footer__logo-img {
+  @include media-tablet {
+    max-width: unset;
+  }
+}
+
+.footer__logo-img:hover {
+  opacity: 0.8;
+}
+
+.footer__logo-img:active {
+  opacity: 0.6;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-top: 42px;
+  padding-bottom: 42px;
+
+  @include media-tablet {
+    padding-top: 52px;
+    padding-bottom: 60px;
+    flex-direction: row;
+  }
+
+  @include media-desktop {
+    padding-top: 51px;
+    padding-bottom: 55px;
+  }
+}
+
+.footer__list {
+  @include reset-list-slyle;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 145px;
+  width: 100%;
+  padding-top: 21px;
+  padding-bottom: 16px;
+  border-top: 1px solid $grey-border;
+  border-bottom: 1px solid $grey-border;
+  list-style: none;
+
+  @include media-tablet {
+    justify-content: flex-end;
+    margin-left: auto;
+    width: unset;
+    border: none;
+    padding: 0;
+  }
+}
+
+.footer__developer-link {
+  @include reset-style-link;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+  text-transform: none;
+  color: $grey-text;
+
+  @include media-tablet {
+    width: 163px;
+    margin: 0;
+  }
+}
+
+.footer__developer-link:hover {
+  color: $green-color-links;
+}
+
+.footer__developer-link:active {
+  color: $green-color-links;
+  opacity: 0.3;
+}
+
+.footer__developer-text {
+  @include basic-text-fs16-lh20;
+  @include reset-text-slyle;
+  line-height: $footer-dev-link-lh;
+  color: $grey-text;
+}
+
+.footer__developer-icon {
+  flex-shrink: 0;
+  margin-right: -6px;
+  fill: currentColor;
+}
+
+.footer__block--copyright {
+  width: 100%;
+
+  @include media-tablet {
+    width: unset;
+    margin-left: auto;
+  }
+}

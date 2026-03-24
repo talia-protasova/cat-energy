@@ -1,0 +1,99 @@
+.bonus {
+  @include basic-text-fs16-lh20;
+  position: relative;
+  color: $light-text;
+  min-height: 290px;
+  background: $basic-green;
+  background-image: url("../img/bonus/mobile/gift-photo-mobile@1x.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 35px;
+  margin-bottom: 33px;
+  padding: 171px 61px 27px 58px;
+  height: 100%;
+
+  @include retina {
+    background-image: url("../img/bonus/mobile/gift-photo-mobile@2x.jpg");
+  }
+
+  @include media-tablet {
+    flex-direction: row;
+    justify-content: flex-end;
+    padding: 55px 124px 52px 58px;
+    margin-top: 70px;
+    margin-bottom: 73px;
+    width: 100%;
+    min-height: 200px;
+    background-size: cover;
+    background-image: url("../img/bonus/tablet/gift-photo-tablet@1x.jpg");
+
+    @include retina {
+      background-image: url("../img/bonus/tablet/gift-photo-tablet@2x.jpg");
+    }
+  }
+
+  @include media-desktop {
+    flex-direction: column;
+    justify-content: flex-end;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 184px 43px 42px 41px;
+    min-height: 289px;
+
+    background-image: url("../img/bonus/desktop/gift-photo-desktop@1x.jpg");
+
+    @include retina {
+      background-image: url("../img/bonus/desktop/gift-photo-desktop@2x.jpg");
+    }
+  }
+}
+
+.bonus::before {
+  position: absolute;
+  content: "";
+  background-image: url("../img/svg/icon-gift.svg");
+  width: 78px;
+  height: 80px;
+  background-repeat: no-repeat;
+  top: 59px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  @include media-tablet {
+    top: 49%;
+    left: 80px;
+    transform: translate(0, -50%);
+  }
+
+  @include media-desktop {
+    top: 56px;
+    left: 50%;
+    transform: translate(-50%, 0);
+  }
+}
+
+.bonus__link {
+  @include reset-style-link;
+  text-transform: none;
+}
+
+.bonus__text {
+  @include basic-text-fs16-lh20;
+  @include reset-text-slyle;
+  color: $light-text;
+
+  @include media-tablet {
+    max-width: 161px;
+    text-align: left;
+  }
+
+  @include media-desktop {
+    text-align: center;
+  }
+}

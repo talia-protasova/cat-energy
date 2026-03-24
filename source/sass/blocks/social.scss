@@ -1,0 +1,63 @@
+.social__item:first-of-type {
+  margin-right: 36px;
+
+  @include media-tablet {
+    margin-right: 30px;
+  }
+}
+
+.social__item:last-of-type {
+  margin-left: 33px;
+
+  @include media-tablet {
+    margin-left: 30px;
+  }
+}
+
+.social__link {
+  color: $grey-text;
+  transition: all 0.2s;
+}
+
+.social__link:hover {
+  color: $green-color-links;
+}
+
+.social__link:active {
+  color: $green-color-links;
+  opacity: 0.3;
+}
+
+.social__link--vk .social__svg {
+  width: 23px;
+  height: 16px;
+
+  @include media-tablet {
+    width: 29px;
+    height: 17px;
+  }
+}
+
+.social__link--inst .social__svg {
+  width: 16px;
+  height: 16px;
+
+  @include media-tablet {
+    width: 23px;
+    height: 23px;
+  }
+}
+
+.social__link--fb .social__svg {
+  width: 22px;
+  height: 19px;
+
+  @include media-tablet {
+    width: 15px;
+    height: 28px;
+  }
+}
+
+.social__svg {
+  fill: currentColor;
+}
