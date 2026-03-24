@@ -52,7 +52,7 @@ source/
 │
 ├── js/
 │ ├── menu-toggle.js
-│ ├── toggle.js
+│ └── toggle.js
 │
 ├── img/
 │ ├── catalog/
